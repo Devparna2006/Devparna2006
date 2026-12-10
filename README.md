@@ -26,9 +26,6 @@
 
 ---
 
-### 🎨 Fun Extras
-> _“Learing every day, building my future.”_
-
 ---
 
 ### 📫 Let's Connect
