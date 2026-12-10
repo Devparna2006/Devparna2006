@@ -10,9 +10,37 @@
 
 ---
 
-### 🧰 Tech Stack
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,java,python,git,github,vscode" />
+### 🧠 My Focus Areas
+- Web Development
+- AI/ML Engineer
+- Cloud computng
+- Problem Solving and DSA
+
+---
+
+## 🚀 My goals
+- Build real-world projects
+- Strengthen my problem-solving skills
+- Contribute to Open-Source projects
+- Become a skilled Software Engineer
+
+---
+
+<h2 align="Left">🛠️ Languages & Tools</h2>
+
+<h3 align="center">Programming Languages</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=c,python,java" />
+</p>
+
+<h3 align="center">Frontend Development</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
+
+<h3 align="center">Tools</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
 ---
