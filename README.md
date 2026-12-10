@@ -27,13 +27,19 @@
 
 ---
 
-### 📫 Let's Connect
-<p align="center">
-  <a href="https://www.linkedin.com/in/devparna-panigrahi-b4b135329">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white" />
+<h2 align="Left">🔗 Connect with Me</h2>
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/devparna-panigrahi-b4b135329/">
+    <img src="https://img.icons8.com/fluency/96/linkedin.png" width="55"/>
   </a>
+  &nbsp;&nbsp;
   <a href="https://github.com/Devparna2006">
-    <img src="https://img.shields.io/badge/GitHub-black?logo=github&logoColor=white" />
+    <img src="https://img.icons8.com/fluency/96/github.png" width="55"/>
+  </a>
+  &nbsp;&nbsp;
+  <a href="mailto:devparna626@gmail.com">
+    <img src="https://img.icons8.com/fluency/96/gmail.png" width="55"/>
   </a>
 </p>
 
