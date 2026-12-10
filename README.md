@@ -1,7 +1,6 @@
 <!-- Devparna2006's Profile README -->
 
 <h1 align="left">Hi, I'm Devparna Panigrahi 👋</h1>
----
 
 ### 💫 About Me
 - 🧠 Always curious and learning something new in **tech & creativity**
