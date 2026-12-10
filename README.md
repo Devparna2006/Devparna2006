@@ -19,7 +19,7 @@
 
 ---
 
-## 🚀 My goals
+### 🚀 My goals
 - Build real-world projects
 - Strengthen my problem-solving skills
 - Contribute to Open-Source projects
