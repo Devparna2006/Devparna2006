@@ -3,9 +3,10 @@
 <h1 align="left">Hi, I'm Devparna Panigrahi 👋</h1>
 
 ### 💫 About Me
-- 🧠 Always curious and learning something new in **tech & creativity**
+- 🎓 3rd year B.Tech IT student
 - 🌱 Currently working on <b>myself</b><br>
 - 💻 Passionate about Programming and Web Develeopment
+- 🚀 Learning new technologies and building projects
 
 ---
 
