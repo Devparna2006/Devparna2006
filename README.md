@@ -3,6 +3,7 @@
 <h1 align="left">Hi, I'm Devparna Panigrahi 👋</h1>
 
 ### 💫 About Me
+
 - 🎓 3rd year B.Tech IT student
 - 🌱 Currently working on <b>myself</b><br>
 - 💻 Passionate about Programming and Web Develeopment
@@ -10,6 +11,7 @@
 
 ---
 ### 🧠 My Focus Areas
+
 - Web Development
 - AI/ML Engineer
 - Cloud computng
