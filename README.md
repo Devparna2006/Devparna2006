@@ -1,18 +1,12 @@
 <!-- Devparna2006's Profile README -->
 
-<h1 align="center">Hi, I'm Devparna Panigrahi 👋</h1>
-<h3 align="center">Software Developer | Aspiring Software Developer</h3>
-
-
+<h1 align="left">Hi, I'm Devparna Panigrahi 👋</h1>
 ---
 
 ### 💫 About Me
 - 🧠 Always curious and learning something new in **tech & creativity**
 - 🌱 Currently working on <b>myself</b><br>
-- 💻 Exploring and continuously improving my programming and problem-solving skills.><br>
-- 🎯 Goal: To build meaningful projects that make life easier<br>
-- 💬 I have basic knowledge of HTML, CSS, Python, Java, C, and JavaScript, and I am currently in the learning phase of Python, Java, and JavaScript
-- 💌 Connect with me on [LinkedIn](https://www.linkedin.com/in/devparna-panigrahi-b4b135329)
+- 💻 Passionate about Programming and Web Develeopment
 
 ---
 
