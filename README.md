@@ -1,7 +1,7 @@
 <!-- Devparna2006's Profile README -->
 
 <h1 align="center">Hi, I'm Devparna Panigrahi 👋</h1>
-<h3 align="center">Frontend Developer|  Aspiring Software Developer</h3>
+<h3 align="center">Software Developer | Aspiring Software Developer</h3>
 
 
 ---
