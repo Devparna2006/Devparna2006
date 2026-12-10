@@ -2,30 +2,25 @@
 
 <h1 align="left">Hi, I'm Devparna Panigrahi 👋</h1>
 
-### 💫 About Me
+## 💫 About Me
 
 - 🎓 3rd year B.Tech IT student
 - 🌱 Currently working on <b>myself</b><br>
 - 💻 Passionate about Programming and Web Develeopment
 - 🚀 Learning new technologies and building projects
 
----
-### 🧠 My Focus Areas
-
+## 🧠 My Focus Areas
 - Web Development
 - AI/ML Engineer
 - Cloud computng
 - Problem Solving and DSA
 
----
-
-### 🚀 My goals
+## 🚀 My goals
 - Build real-world projects
 - Strengthen my problem-solving skills
 - Contribute to Open-Source projects
 - Become a skilled Software Engineer
 
----
 
 <h2 align="Left">🛠️ Languages & Tools</h2>
 
@@ -44,9 +39,8 @@
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
----
 
-### 🌟 Featured Projects
+## 🌟 Featured Projects
 | Project | Description | Tech |
 |----------|--------------|------|
 | [Stop-Watch](https://github.com/Devparna2006/Stop-Watch) | A clean and simple stopwatch built with JavaScript. | JS |
@@ -54,7 +48,6 @@
 | [Netflix Clone](https://github.com/Devparna2006/Netflix-clone) | Front-end clone of Netflix UI. | HTML, CSS |
 | [Scam Alert Platform](https://github.com/Devparna2006/scam-alert-platform) | Platform to report and track scams. | Collaboration |
 
----
 
 <h2 align="Left">🔗 Connect with Me</h2>
 
