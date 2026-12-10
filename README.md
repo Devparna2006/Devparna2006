@@ -9,13 +9,11 @@
 - 🚀 Learning new technologies and building projects
 
 ---
-
 ### 🧠 My Focus Areas
 - Web Development
 - AI/ML Engineer
 - Cloud computng
 - Problem Solving and DSA
-
 ---
 
 ## 🚀 My goals
